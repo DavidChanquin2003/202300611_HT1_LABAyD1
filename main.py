@@ -6,5 +6,5 @@ app = FastAPI()
 def obtener_perfil():
     return {
         "nombre": "David Arturo Chanquin Velásquez",
-        "cancion_favorita": "Lo Siento BB"
+        "album_favorito": "Minutes to Midnight de Linkin Park"
     }
